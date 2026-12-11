@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Request your piercing appointment with Azi's Piercings in Mbabane, Eswatini. Choose your service and preferred appointment date.">
+    <meta name="author" content="Azi's Piercings">
+
+    <title>Book an Appointment | AZI'S PIERCINGS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="announcement">
+        <p>YOUR STYLE. YOUR STORY. YOUR NEXT DETAIL.</p>
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Azi's Piercings home">
+            <span class="brand-mark">A<span>.</span></span>
+            <span class="brand-name">AZI'S PIERCINGS</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Our work</a>
+            <a href="contact.html">Contact</a>
+            <a class="nav-cta active" href="booking.html">Book now <span>↗</span></a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BOOKING INTRO -->
+        <section class="booking-hero">
+            <div class="booking-hero-copy">
+                <p class="eyebrow"><span></span> 04 / YOUR NEXT DETAIL</p>
+
+                <h1>
+                    Let's make
+                    <em>it official.</em>
+                </h1>
+
+                <p>
+                    Your next piercing starts with a simple request.
+                    Tell us what you're thinking, and let's plan your visit.
+                </p>
+            </div>
+
+            <div class="booking-hero-mark">
+                <span>A.</span>
+                <p>THE NEXT DETAIL<br>IS YOURS TO CHOOSE.</p>
+            </div>
+
+            <div class="booking-hero-footer">
+                <span>AZI'S PIERCINGS</span>
+                <span>MBABANE · ESWATINI</span>
+            </div>
+        </section>
+
+        <!-- BOOKING FORM AREA -->
+        <section class="booking-main">
+
+            <div class="booking-sidebar">
+                <p class="eyebrow">THE APPOINTMENT</p>
+
+                <h2>Your time.<br><em>Your style.</em></h2>
+
+                <p class="booking-sidebar-text">
+                    Complete the form with your preferred service
+                    and appointment details. Azi will follow up
+                    to confirm availability.
+                </p>
+
+                <div class="booking-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Choose your detail</h3>
+                        <p>Select the service you're interested in.</p>
+                    </div>
+                </div>
+
+                <div class="booking-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Pick your date</h3>
+                        <p>Share the date and time you'd prefer.</p>
+                    </div>
+                </div>
+
+                <div class="booking-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Send your request</h3>
+                        <p>Azi will get back to you about availability.</p>
+                    </div>
+                </div>
+
+                <div class="booking-location">
+                    <span>FIND US</span>
+                    <p>Mpolonjeni via Mahwalala,<br>Mbabane, Eswatini.</p>
+                </div>
+            </div>
+
+            <div class="booking-form-wrap">
+
+                <div class="form-heading">
+                    <p class="eyebrow">LET'S GET STARTED</p>
+                    <h2>Appointment <em>request.</em></h2>
+                    <p>Fields marked with * are required.</p>
+                </div>
+
+                <form id="bookingForm" class="booking-form">
+
+                    <div class="form-group">
+                        <label for="customerName">Your full name *</label>
+                        <input type="text" id="customerName" name="name" placeholder="Enter your name"
+                            autocomplete="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerPhone">WhatsApp number *</label>
+                        <input type="tel" id="customerPhone" name="phone" placeholder="e.g. +268 76 123 456"
+                            autocomplete="tel" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Choose your service *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a piercing</option>
+
+                            <optgroup label="Ear piercings">
+                                <option value="Ear lobes">Ear lobes — E80</option>
+                                <option value="Helix">Helix — E90</option>
+                                <option value="Double helix">Double helix — E100</option>
+                                <option value="Tragus">Tragus — E100</option>
+                                <option value="Conch">Conch — E100</option>
+                                <option value="Rook">Rook — E110</option>
+                            </optgroup>
+
+                            <optgroup label="Facial piercings">
+                                <option value="Nose">Nose — E100</option>
+                                <option value="Septum">Septum — E200</option>
+                                <option value="Eyebrow">Eyebrow — E190</option>
+                            </optgroup>
+
+                            <optgroup label="Body piercings">
+                                <option value="Belly">Belly — E180</option>
+                            </optgroup>
+
+                            <optgroup label="Other services">
+                                <option value="Jewellery change">Jewellery change — E100</option>
+                                <option value="Oral piercing enquiry">Oral piercing enquiry</option>
+                                <option value="Other service">Other service / enquiry</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="appointmentDate">Preferred date *</label>
+                            <input type="date" id="appointmentDate" name="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="appointmentTime">Preferred time *</label>
+                            <select id="appointmentTime" name="time" required>
+                                <option value="">Choose a time</option>
+                                <option value="Morning">Morning</option>
+                                <option value="Afternoon">Afternoon</option>
+                                <option value="Evening">Evening</option>
+                                <option value="Flexible">I'm flexible</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="extraDetails">Anything else Azi should know?</label>
+                        <textarea id="extraDetails" name="notes" rows="4"
+                            placeholder="Tell us more about the piercing you're interested in..."></textarea>
+                    </div>
+
+                    <div class="booking-consent">
+                        <p>
+                            Submitting this form sends an appointment request.
+                            Your appointment is not confirmed until Azi responds
+                            and confirms availability.
+                        </p>
+                    </div>
+
+                    <button type="submit" class="button button-primary booking-submit">
+                        Send appointment request <span>↗</span>
+                    </button>
+
+                    <p class="form-footnote">
+                        You'll continue to WhatsApp to send your request.
+                    </p>
+
+                </form>
+            </div>
+
+        </section>
+
+        <!-- CLOSING MESSAGE -->
+        <section class="booking-bottom">
+            <p class="eyebrow">A LITTLE REMINDER</p>
+            <h2>Details that <em>define you.</em></h2>
+            <p>We look forward to helping you find your next detail.</p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <a href="index.html" class="footer-logo">
+                AZI<span>.</span>
+                <small>PIERCINGS</small>
+            </a>
+
+            <p>Details that define you.</p>
+
+            <div class="footer-links">
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="booking.html">Book now</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 AZI'S PIERCINGS</span>
+            <span>MADE FOR SELF-EXPRESSION.</span>
+            <a href="index.html">BACK TO HOME ↑</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
