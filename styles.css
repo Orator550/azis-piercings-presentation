@@ -2267,3 +2267,625 @@ a {
         font-size: 9px;
     }
 }
+
+/* =========================================
+   AZI'S PIERCINGS
+   PREMIUM MOBILE REFINEMENT
+   Desktop styles remain unchanged.
+========================================= */
+
+@media (max-width: 760px) {
+
+    /* GLOBAL MOBILE IMPROVEMENTS */
+
+    body {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    section {
+        min-width: 0;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin-bottom: 16px;
+    }
+
+    .button {
+        min-height: 48px;
+        padding: 15px 22px;
+        font-size: 10px;
+        letter-spacing: 1.3px;
+    }
+
+    /* HEADER */
+
+    .site-header {
+        min-height: 72px;
+        padding: 12px 5%;
+    }
+
+    .brand {
+        gap: 10px;
+    }
+
+    .brand-mark {
+        width: 38px;
+        height: 38px;
+        font-size: 21px;
+    }
+
+    .brand-name {
+        font-size: 14px;
+        letter-spacing: 0.5px;
+    }
+
+    .menu-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
+    .main-nav {
+        padding: 25px 7% 30px;
+        gap: 20px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    /* HOMEPAGE HERO */
+
+    .hero {
+        padding: 55px 6% 65px;
+        gap: 35px;
+    }
+
+    .hero-copy {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(47px, 11vw, 65px);
+        line-height: 1.08;
+        letter-spacing: -1.5px;
+        margin-bottom: 20px;
+    }
+
+    .hero h1 em {
+        font-size: 0.66em;
+        line-height: 1.35;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        line-height: 1.85;
+        max-width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .hero-actions {
+        gap: 15px;
+    }
+
+    .hero-actions .button {
+        width: 100%;
+    }
+
+    .hero-meta {
+        font-size: 9px;
+        line-height: 1.8;
+        margin-top: 28px;
+    }
+
+    .hero-image-frame {
+        height: clamp(290px, 95vw, 410px);
+        padding: 8px;
+    }
+
+    .visual-stamp {
+        width: 76px;
+        height: 76px;
+        left: -5px;
+        bottom: 48px;
+        font-size: 11px;
+    }
+
+    .image-caption {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .hero-bottom-note {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    /* BRAND STATEMENT */
+
+    .statement-section {
+        padding: 75px 7%;
+    }
+
+    .statement-content h2 {
+        font-size: clamp(37px, 9vw, 49px);
+        line-height: 1.2;
+    }
+
+    .statement-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .statement-symbol {
+        font-size: 65px;
+        opacity: 0.7;
+    }
+
+    /* SERVICES */
+
+    .services-section,
+    .service-intro,
+    .price-list-section,
+    .service-notes {
+        padding: 70px 6%;
+    }
+
+    .services-section .section-heading h2 {
+        font-size: 42px;
+    }
+
+    .service-grid {
+        gap: 16px;
+    }
+
+    .service-card {
+        min-height: 275px;
+        padding: 26px;
+    }
+
+    .service-symbol {
+        font-size: 62px;
+        top: 45px;
+        right: 25px;
+    }
+
+    .service-card-bottom h3 {
+        font-size: 34px;
+    }
+
+    .service-card-bottom>p {
+        font-size: 9px;
+    }
+
+    .experience-section {
+        padding: 70px 6%;
+        gap: 35px;
+    }
+
+    .experience-large {
+        font-size: clamp(100px, 25vw, 135px);
+    }
+
+    .experience-copy h2 {
+        font-size: 42px;
+    }
+
+    .experience-copy>p:not(.eyebrow) {
+        font-size: 14px;
+    }
+
+    /* SHARED BOOKING CTA */
+
+    .booking-section {
+        padding: 70px 6%;
+    }
+
+    .booking-content h2 {
+        font-size: clamp(38px, 9vw, 49px);
+    }
+
+    .booking-content p:not(.eyebrow) {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .booking-side {
+        font-size: 9px;
+        line-height: 1.8;
+    }
+
+    /* SERVICES PAGE */
+
+    .services-hero {
+        min-height: 480px;
+        padding: 65px 6% 90px;
+    }
+
+    .services-hero-copy h1 {
+        font-size: clamp(53px, 12vw, 75px);
+        letter-spacing: -1px;
+        line-height: 1.08;
+    }
+
+    .services-hero-copy>p:not(.eyebrow) {
+        font-size: 14px;
+    }
+
+    .services-hero-footer,
+    .gallery-hero-footer,
+    .booking-hero-footer {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .service-intro h2 {
+        font-size: 40px;
+    }
+
+    .price-heading h2 {
+        font-size: 43px;
+    }
+
+    .category-heading {
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        gap: 10px;
+    }
+
+    .category-heading h3 {
+        font-size: clamp(23px, 6vw, 30px);
+    }
+
+    .price-row {
+        gap: 12px;
+        padding: 18px 0;
+    }
+
+    .price-row h4 {
+        font-size: 18px;
+    }
+
+    .price-row p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .price {
+        font-size: 21px;
+    }
+
+    .service-enquiry {
+        padding: 28px 22px;
+        gap: 22px;
+    }
+
+    .service-enquiry h3 {
+        font-size: 30px;
+    }
+
+    .service-enquiry div>p:last-child {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .notes-title h2 {
+        font-size: 42px;
+    }
+
+    .note-item h3 {
+        font-size: 20px;
+    }
+
+    .note-item p {
+        font-size: 13px;
+    }
+
+    /* GALLERY */
+
+    .gallery-hero {
+        padding: 60px 6% 90px;
+        gap: 35px;
+    }
+
+    .gallery-hero-content h1 {
+        font-size: clamp(48px, 11vw, 67px);
+        line-height: 1.1;
+    }
+
+    .gallery-hero-content>p:not(.eyebrow) {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .gallery-hero-image {
+        height: clamp(270px, 85vw, 370px);
+        padding: 8px;
+    }
+
+    .gallery-image-caption {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .gallery-statement,
+    .gallery-collection {
+        padding: 70px 6%;
+    }
+
+    .gallery-statement h2,
+    .gallery-heading h2 {
+        font-size: 40px;
+    }
+
+    .gallery-statement>p:last-child {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .gallery-heading>p {
+        font-size: 9px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: clamp(155px, 48vw, 215px);
+        gap: 10px;
+    }
+
+    .gallery-item-wide {
+        grid-column: span 2;
+    }
+
+    .gallery-item-tall {
+        grid-row: span 2;
+    }
+
+    .gallery-item figcaption {
+        font-size: 8px;
+        letter-spacing: 0.7px;
+        padding: 10px;
+    }
+
+    .gallery-cta {
+        padding: 70px 6%;
+    }
+
+    .gallery-cta-content h2 {
+        font-size: 44px;
+    }
+
+    .gallery-cta-content>p:not(.eyebrow) {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* BOOKING PAGE */
+
+    .booking-hero {
+        min-height: 360px;
+        padding: 60px 6% 90px;
+    }
+
+    .booking-hero-copy h1 {
+        font-size: clamp(46px, 11vw, 65px);
+        line-height: 1.1;
+    }
+
+    .booking-hero-copy>p:not(.eyebrow) {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .booking-main {
+        padding: 65px 6%;
+        gap: 35px;
+    }
+
+    .booking-sidebar h2 {
+        font-size: 42px;
+    }
+
+    .booking-sidebar-text {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .booking-step {
+        gap: 12px;
+    }
+
+    .booking-step h3 {
+        font-size: 19px;
+    }
+
+    .booking-step p,
+    .booking-location p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .booking-form-wrap {
+        padding: 28px 20px;
+    }
+
+    .form-heading h2 {
+        font-size: 34px;
+    }
+
+    .form-heading>p:last-child {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .booking-form .form-group label {
+        font-size: 11px;
+    }
+
+    .booking-form input,
+    .booking-form select,
+    .booking-form textarea {
+        min-height: 50px;
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    .booking-form textarea {
+        min-height: 120px;
+    }
+
+    .booking-consent {
+        padding: 15px;
+    }
+
+    .booking-consent p {
+        font-size: 12px;
+    }
+
+    .form-footnote {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .booking-bottom {
+        padding: 65px 6%;
+    }
+
+    .booking-bottom h2 {
+        font-size: 40px;
+    }
+
+    .booking-bottom>p:last-child {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* CONTACT PAGE */
+
+    .contact-page-hero {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .contact-page-hero h1 {
+        font-size: clamp(44px, 10vw, 65px);
+        line-height: 1.1;
+    }
+
+    .contact-details-section {
+        padding: 70px 6%;
+    }
+
+    .contact-section-top {
+        gap: 18px;
+        margin-bottom: 35px;
+    }
+
+    .contact-section-top h2 {
+        font-size: 40px;
+    }
+
+    .contact-section-top p:not(.eyebrow) {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .contact-details-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .contact-card {
+        min-height: 250px;
+        padding: 25px;
+    }
+
+    .contact-card-icon {
+        margin: 17px 0;
+    }
+
+    .contact-card-content h3 {
+        font-size: 25px;
+    }
+
+    .contact-card-content p {
+        font-size: 13px;
+    }
+
+    .contact-card-link {
+        font-size: 10px;
+        padding-top: 20px;
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+        padding: 50px 6% 22px;
+    }
+
+    .footer-main {
+        gap: 23px;
+        padding-bottom: 30px;
+    }
+
+    .footer-main>p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .footer-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px 20px;
+        width: 100%;
+    }
+
+    .footer-links a {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .footer-bottom {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+}
+
+/* EXTRA SMALL PHONES */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .hero-image-frame {
+        height: 290px;
+    }
+
+    .gallery-grid {
+        grid-auto-rows: 145px;
+    }
+
+    .booking-form-wrap {
+        padding: 22px 15px;
+    }
+
+    .price-row h4 {
+        font-size: 16px;
+    }
+
+    .price {
+        font-size: 19px;
+    }
+
+    .footer-links {
+        column-gap: 10px;
+    }
+}
